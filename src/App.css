@@ -1,0 +1,201 @@
+:root {
+  --mainBg-color: #f14647;
+  --seconBg-color: #e0eeff;
+  --tableHeadBg-color: #eeeef1;
+  --text-color: #343c6a;
+  --background-color: #f5f7fa;
+  --loginHeader-color: #f4f1f1;
+  --Icon-default-Icon: #b1b1b1;
+  --Table-Header-Button-Bg: #2d373f;
+  --status-text-color: #1f62c1;
+  --pagination-border-color: #e5e5e5;
+  --pagination-active-color: #d6def1;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Inter-Regular';
+  margin: 0;
+  padding: 0;
+  float: left;
+  width: 100%;
+}
+.custom-scrollbar-track-vertical {
+  background-color: transparent;
+  z-index: 999 !important;
+}
+
+.custom-scrollbar-thumb-vertical {
+  background-color: #b4b4b4;
+  border-radius: 8px;
+  z-index: 1000 !important;
+}
+
+button {
+  cursor: pointer;
+}
+
+.gstreporttableadded thead tr th,
+.gstreporttableadded tbody tr td {
+  white-space: nowrap;
+}
+.sidebar-menu-link {
+  position: relative;
+}
+.sidebar-menu-link.active::before {
+  content: '';
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background-color: var(--mainBg-color);
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 0% 50px 50px 0;
+}
+
+#login .form-groups label {
+  font-weight: 500;
+  color: #282f33;
+}
+#login .form-groups {
+  margin-bottom: 5px;
+}
+#login input {
+  height: 45px;
+  border-radius: 6px;
+}
+#login button[type='submit'] {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 6px;
+}
+#dashboard #table-main {
+  padding: 0px;
+  box-shadow: none;
+  margin: 0px;
+}
+
+/* upload field css */
+.upload_image_wrappers {
+  /* float: left;
+  width: 100%; */
+  padding: 10px;
+  border: 1px dashed #d1d5e8;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.upload_image_wrappers input {
+  position: absolute;
+  left: 0;
+  top: 0;
+  visibility: hidden;
+  float: left;
+  width: 100%;
+  height: 100%;
+}
+.form_modal_content form {
+  padding: 0 15px;
+  margin-top: 5px;
+}
+.form_modal_content form #footer-buttons {
+  margin-right: 0;
+}
+.ql-container {
+  min-height: 120px;
+}
+.ql-toolbar.ql-snow {
+  border: 0 !important;
+}
+.ql-container.ql-snow {
+  border: 0 !important;
+}
+.quill .ql-toolbar.ql-snow {
+  border-bottom: 1px solid #d1d5dc !important;
+}
+.ql-editor {
+  padding: 10px !important;
+  height: 100px !important;
+}
+.table_wrapper {
+  float: left;
+  width: 100%;
+  border-radius: 0.5rem;
+}
+.common_search {
+  background-image: url('../public/icons/arrow_down.png');
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 12px;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 25px;
+}
+.banner_image_section #footer-buttons {
+  width: 100%;
+}
+.ql-editor {
+  height: 280px !important;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.service_requests_table_layout #table-main {
+  box-shadow: none;
+  border-radius: 0px 0px 10px 10px;
+  margin: 0px !important;
+}
+.service_requests_table_layout .table-pagination {
+  margin-left: 0px !important;
+  margin-bottom: 10px !important;
+}
+.date_picker_filters .react-datepicker__tab-loop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+.date_picker_filters .datepicker_main {
+  background-image: url('../public/icons/calendar.png');
+  background-repeat: no-repeat;
+  background-position: right 11px center;
+  background-size: 18px;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 34px;
+  width: 220px;
+}
+.date_picker_filters .react-datepicker__close-icon {
+  right: 29px;
+}
+.date_picker_filters .react-datepicker__close-icon::after {
+  height: 14px;
+  width: 14px;
+  padding: 1px;
+  font-size: 12px;
+  background-color: #f14647;
+}
+
+/* For Chrome, Safari, Edge, Opera */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* For Firefox */
+input[type='number'] {
+  -moz-appearance: textfield;
+}
